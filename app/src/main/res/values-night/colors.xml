@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme-aware text colors for night mode -->
+    <color name="text_color_primary">@color/text_color_primary_dark</color>
+    <color name="text_color_secondary">@color/text_color_secondary_dark</color>
+    <color name="text_color_hint">@color/text_color_hint_dark</color>
+</resources>

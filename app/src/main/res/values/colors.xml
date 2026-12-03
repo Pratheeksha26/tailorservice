@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple shades -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+
+    <!-- Teal shades -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Green shades -->
+    <color name="green_700">#FF4CAF50</color>
+
+    <!-- Basic colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FFFF0000</color>
+
+    <!-- Text colors -->
+    <color name="text_color_primary_light">#DE000000</color>  <!-- 87% black -->
+    <color name="text_color_secondary_light">#8A000000</color> <!-- 54% black -->
+    <color name="text_color_hint_light">#42000000</color>      <!-- 26% black -->
+
+    <color name="text_color_primary_dark">#DEFFFFFF</color>    <!-- 87% white -->
+    <color name="text_color_secondary_dark">#8AFFFFFF</color>  <!-- 54% white -->
+    <color name="text_color_hint_dark">#42FFFFFF</color>       <!-- 26% white -->
+
+    <!-- Theme-aware text colors (using selectors) -->
+    <color name="text_color_primary">@color/text_color_primary_light</color>
+    <color name="text_color_secondary">@color/text_color_secondary_light</color>
+    <color name="text_color_hint">@color/text_color_hint_light</color>
+</resources>
